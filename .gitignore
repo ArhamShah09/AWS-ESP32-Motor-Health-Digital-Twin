@@ -1,0 +1,25 @@
+# Local credentials and secrets
+secrets.h
+*.pem
+*.key
+*_credentials.csv
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arduino / IDE
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
